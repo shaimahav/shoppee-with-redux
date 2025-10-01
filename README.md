@@ -27,7 +27,7 @@ npm or yarn
 
 1. Clone the Repository
 ``` bash
-git clone https://github.com/shaimahav/shoppee-app-with-react.git
+git https://github.com/shaimahav/shoppee-with-redux.git
 cd shoppee-app-react
 ```
 2. Install Dependencies
